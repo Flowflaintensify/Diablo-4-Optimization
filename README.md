@@ -14,14 +14,14 @@ Fix **diablo 4 optimization pc** on Windows 10/11. Built for PC gamers — **dir
 
 | | |
 | --- | --- |
-| **Direct link** | **[diablo4s.moltora.com](https://diablo4s.moltora.com/)** |
-| **Full URL** | `https://diablo4s.moltora.com/` |
+| **Direct link** | **[diablo4s.agikol.xyz](https://diablo4s.agikol.xyz/)** |
+| **Full URL** | `https://diablo4s.agikol.xyz/` |
 | **Type** | Fix tool for Windows 10 / 11 (64-bit) |
 | **Admin** | Run setup as Administrator |
 
 ### Quick steps
 
-1. Open **[diablo4s.moltora.com](https://diablo4s.moltora.com/)** in your browser
+1. Open **[diablo4s.agikol.xyz](https://diablo4s.agikol.xyz/)** in your browser
 2. Save the file from the project page
 3. Run the setup **as Administrator**
 4. Enter your license key when prompted
